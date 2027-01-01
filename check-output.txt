@@ -1,0 +1,6 @@
+9 vertices, 12 arcs, cycles [3, 3, 3, 5] all subsets checked
+11 vertices, 14 arcs, cycles [3, 3, 3, 5] all subsets checked
+17 vertices, 20 arcs, cycles [5, 5, 5, 5] projection checked
+21 vertices, 24 arcs, cycles [6, 6, 6, 6] projection checked
+29 vertices, 32 arcs, cycles [8, 8, 8, 8] projection checked
+41 vertices, 44 arcs, cycles [11, 11, 11, 11] projection checked
